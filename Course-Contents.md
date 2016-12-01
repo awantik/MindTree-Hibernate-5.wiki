@@ -13,4 +13,5 @@
 14. Transactions
 15. HQL
 16. HCQL 
-17. Criteria
+17. Criteria, Restrictions, Projections
+18. Named Query
