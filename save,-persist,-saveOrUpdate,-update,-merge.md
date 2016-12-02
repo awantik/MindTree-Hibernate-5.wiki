@@ -18,7 +18,8 @@
 * adds entity objects to persistent cotext & track any further changes. Any further changes can be persisted using persist.
 
 ###update
-* Should be used only when you know that you are updating the entity information
+* Should be used only when you know that you are updating the entity information.
+* Update doesn't return anything.
 
 ###Merge
 * Used to update existing values.
