@@ -13,6 +13,25 @@
 * Persist doesn't return anything, persist object is used to get generated identifier.
 
 ###saveOrUpdate
-* 
+* This results into insert or update queries based on data. If the data is present in the database, update will be executed.
+* We can use saveOrUpdate without transaction, but issue will mapped objects.
+* adds entity objects to persistent cotext & track any further changes. Any further changes can be persisted using persist.
+
+###update
+* Should be used only when you know that you are updating the entity information
+
+###Merge
+* Used to update existing values.
+* This method creates a copy from the passed entity object & return it.
+* This means the returned object is different from passed object.
+* Return object can be tracked for further changes but passed object cannot.
+ 
+  Employee emp = (Employee) session.load(Employee.class, 1L);
+  emp.age = 66;
+  Transaction tx = session.beginTransaction();
+  Employee emp1 = session.merge(emp);
+  emp1 is tracked for changes
+  emp is not tracked for changes
+
  
   
