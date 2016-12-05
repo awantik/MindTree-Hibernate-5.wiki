@@ -48,4 +48,14 @@ Spring MVC is web development framework which used DI & have MVC Architecture.
    - Bean to support file uploads
    - Settings to support file uploads
    - How Spring MVC is configured - Annotation or XML
-
+* Controller 
+   - The DS sends Http Req to all the controllers mentioned in it's configuration
+   - Among all the controllers, one is chosen based on @RequestMapping information 
+   - In the controller, on finding the right match - the function provides view name & model information
+   - Return ModelAndView Object - consist of model information & view name
+   - Controller returns ModelAndView object to DispatcherServlet
+   - DS retrieves view names & uses InternalViewResolver to find view template location.
+   
+##Annotations
+* RequestMapping
+* RequestParam 
