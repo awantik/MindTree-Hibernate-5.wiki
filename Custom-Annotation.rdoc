@@ -9,6 +9,12 @@
 * Annotations are created by using @ sign, followed by the keyword interface, and followed by annotation name.
   `@interface MyAnnotation{ ...}`
 * Members can be declared but looks like methods. We should not provide implementation for these members.
+ 
+(({(({ @interface Bean{}))}))
+ (({(({Sting name();}))}))
+ (({(({}}))}))
+  (({(({@Bean(name="abc")}))})) 
+
 * All annotations extends java.lang.annotation.Annotation interface. 
 * Use 'default' to assign default value to member
 
