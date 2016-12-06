@@ -27,4 +27,11 @@
   2. CLASS - Discarded during runtime
   3. RUNTIME - All annotations will be available to you in run-time for JVM
 
+##Important Functions
+###getAnnotations(AnnotationName.class)
+Checks if the class/function have the annotation 'AnnotationName', if present returns an annotation object.
+Use it on class to get class annotation & on method to get method annotation. Can work on .class & .getMethod
 
+###getMethod("methodname")
+Checks whether method is present in class & returns method object if it is.  
+ 
