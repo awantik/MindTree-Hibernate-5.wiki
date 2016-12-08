@@ -15,3 +15,7 @@
 ###3rd Approach
 * Annotate the Primary Key class with @Id
 * Primary Key Class should be @Embeddable & Serializable 
+
+Notes:
+* Embedded Class should be serializable 
+* Should have implemented hashcode & equals
