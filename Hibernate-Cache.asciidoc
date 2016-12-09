@@ -65,4 +65,7 @@ Caching strategies -
     <version>2.6.9</version>
 </dependency>   
 
- 
+##Steps to integrate EhCache to Hibernate Project
+* Enable ehCache into hibernate.cfg.xml
+* Provide ehCache.xml for secondary level cache configuration
+* Add secondary caching annotations in Entity classes 
