@@ -1,5 +1,15 @@
-##First Level Cache - Enabled by default & works in session scope
-##Second Level Cache - Available globally in session factory scope
+##Cache
+There may b HW support for it but essentially it is some algorithm which minimizes database access time
+
+##First Level Cache
+* Enabled by default
+* Works in session scope. 
+* If you are trying to load same entity in same session, due to first level caching the second query will not access database.
+* Across different session, we won't see Primary session in action.
+
+##Second Level Cache 
+* Primary Caching is not available across different session.
+* But, same entity is usually accessed across session. To minimize db access, secondary caching functionality kicks in.
 
 ###Second Level Cache
 1. Whenever we are trying to load an entity, first check happens to first level cache.
