@@ -40,6 +40,17 @@ Caching strategies -
    nonstrict-read-write - Occational need to update data, fast & optimized for minimal write operation
    transactional - Concurrent caches where both reading & writing entities are aware of the changes, eg JBoss TreeCache
 
-
+###Dependencies
+<dependency>
+    <groupId>org.hibernate</groupId>
+    <artifactId>hibernate-ehcache</artifactId>
+    <version>4.3.5.Final</version>
+</dependency>
+<!-- https://mvnrepository.com/artifact/net.sf.ehcache/ehcache-core -->
+<dependency>
+    <groupId>net.sf.ehcache</groupId>
+    <artifactId>ehcache-core</artifactId>
+    <version>2.6.9</version>
+</dependency>   
 
  
