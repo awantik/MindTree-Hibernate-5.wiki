@@ -1,7 +1,7 @@
-First Level Cache - Enabled by default & works in session scope
-Second Level Cache - Available globally in session factory scope
+##First Level Cache - Enabled by default & works in session scope
+##Second Level Cache - Available globally in session factory scope
 
-Second Level Cache
+###Second Level Cache
 1. Whenever we are trying to load an entity, first check happens to first level cache.
 2. Only if data is not present there in first level, lookup happens in second level cache.
 3. If second level cache has cached entity, it is returned as a result of load method.
@@ -12,16 +12,16 @@ Second Level Cache
 8. Based on Cache Config XML, timeouts will decide life of cache
 
 
-ehCache
+###ehCache
 1. Terracota ehCache is popular open source
 2. It can be used as standalone second level cache.
 3. This can be configured for clustering
 
-Configuration of ehCache
+###Configuration of ehCache
 1. Configure Hibernate for Second Level Cache
 2. Specify second level cache
 
-Configuring entity classes
+###Configuring entity classes
 1. @Cache(usage=CacheConcurrencyStrategy.*)
 Caching strategies - 
    none - No Caching will happen
