@@ -1,8 +1,8 @@
 ###save
 * Used to save entity in database
-* If we use this without transaction & we have cascading between entities, then only primary key gets save unless we flush the session.
+* Issue: If we use this without transaction & we have cascading between entities, then only primary key gets save unless we flush the session.
 * We should not use save outside transaction boundaries.
-* save() method returns generated id immediately, this is possible because primary object is saved as soon as save method is invokes
+* save() method returns generated id immediately, this is possible because primary object is saved as soon as save method is invoked
 * If there are other objects mapped to the primary object, they gets saved at the time of committing transaction.
 * For the objects in persistent state, save updates the data through update query. This happens when tx.commit() is done.
 * save() load entity object to persistent context.
