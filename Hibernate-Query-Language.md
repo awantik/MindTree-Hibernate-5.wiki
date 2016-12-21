@@ -48,3 +48,8 @@
 ##Pagination using Query
 ###setFirstResult
 ###setMaxResults
+
+###JOIN
+* HQL supports inner joins, left outer join, right outer join & full join.
+* Have Student class & Address Class. Address is member of Student class
+* "SELECT S.name, A.CITY from Student S INNER JOIN S.address A" 
