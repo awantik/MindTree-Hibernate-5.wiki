@@ -10,9 +10,10 @@
 11. Mapping Super Class _Done_
 12. Mapping Collections _Done_
 13. Caching _Done_
-14. Transactions
+14. Transactions _Done_
 15. HQL _Done_
 16. HCQL  _Done_
 17. Criteria, Restrictions, Projections _Done_
 18. Named Query _Done_
-19. NoSQL Integration
+19. Hibernate Interceptors _Done_
+19. NoSQL Integration _Done_
