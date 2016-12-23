@@ -16,4 +16,4 @@
 17. Criteria, Restrictions, Projections _Done_
 18. Named Query _Done_
 19. Hibernate Interceptors _Done_
-19. NoSQL Integration _Done_
+20. NoSQL Integration _Done_
