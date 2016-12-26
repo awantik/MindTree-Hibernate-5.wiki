@@ -18,7 +18,7 @@
 * Primary Caching is not available across different session.
 * But, same entity is usually accessed across session. To minimize db access, secondary caching functionality kicks in.
 
-###Second Level Cache
+###How Secondary Level Cache Works ?
 1. Whenever we are trying to load an entity, first check happens to first level cache.
 2. Only if data is not present there in first level, lookup happens in second level cache.
 3. If second level cache has cached entity, it is returned as a result of load method.
@@ -41,13 +41,14 @@
 2. Specify second level cache
 
 ###Configuring entity classes
-1. @Cache(usage=CacheConcurrencyStrategy.*)
+1. @Cache enables an entity for caching
+2. @Cache(usage=CacheConcurrencyStrategy.*)
 Caching strategies - 
-   ((*none*)) - No Caching will happen
-   ((*read-only*)) - If application is read only & not modify, read only cache will be used
-   ((*read-write*)) - caching support read write operations
-   ((*nonstrict-read-write*)) - Occational need to update data, fast & optimized for minimal write operation
-   ((*transactional*)) - Concurrent caches where both reading & writing entities are aware of the changes, eg JBoss TreeCache
+   none - No Caching will happen
+   read-only - If application is read only & not modify, read only cache will be used
+   read-write - caching support read write operations
+   nonstrict-read-write - Occational need to update data, fast & optimized for minimal write operation
+   transactional - Concurrent caches where both reading & writing entities are aware of the changes, eg JBoss TreeCache
 
 ###Dependencies
 <dependency>
