@@ -43,11 +43,16 @@
 ###Configuring entity classes
 1. @Cache enables an entity for caching
 2. @Cache(usage=CacheConcurrencyStrategy.*)
-Caching strategies - 
+   Caching strategies are as follows :-  
+
    none - No Caching will happen
+
    read-only - If application is read only & not modify, read only cache will be used
+
    read-write - caching support read write operations
+
    nonstrict-read-write - Occational need to update data, fast & optimized for minimal write operation
+
    transactional - Concurrent caches where both reading & writing entities are aware of the changes, eg JBoss TreeCache
 
 ###Dependencies
