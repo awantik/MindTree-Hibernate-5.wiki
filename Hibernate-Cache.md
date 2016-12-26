@@ -31,7 +31,7 @@
 8. Based on Cache Config XML, timeouts will decide life of cache
 
 
-###ehCache
+###ehCache - Popular Secondary Level Cache
 1. Terracota ehCache is popular open source
 2. It can be used as standalone second level cache.
 3. This can be configured for clustering
