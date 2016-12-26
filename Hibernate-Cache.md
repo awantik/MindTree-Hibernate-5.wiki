@@ -24,7 +24,9 @@
 3. If second level cache has cached entity, it is returned as a result of load method.
 4. Before returning the entity, bring data from second level cache to first level cache.
 5. If entity is not found in first level or second level cache, no option but to access database.
-6. Entity is bought to both the caches before returning the load method. 
+6. Entity is bought to both the caches before returning the load method after database access. 
+
+###Imp Notes
 7. Changes to database directly has no way to update second level cache.
 8. Based on Cache Config XML, timeouts will decide life of cache
 
