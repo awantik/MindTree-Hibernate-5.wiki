@@ -56,7 +56,7 @@
    transactional - Concurrent caches where both reading & writing entities are aware of the changes, eg JBoss TreeCache
 
 ###Dependencies
-<dependency>
+     <dependency>
        <groupId>org.hibernate</groupId>
        <artifactId>hibernate-core</artifactId>
        <version>4.3.5.Final</version>
@@ -68,17 +68,17 @@
        <version>5.0.5</version>
      </dependency>
 
-<dependency>
-    <groupId>org.hibernate</groupId>
-    <artifactId>hibernate-ehcache</artifactId>
-    <version>4.3.5.Final</version>
-</dependency>
+    <dependency>
+      <groupId>org.hibernate</groupId>
+      <artifactId>hibernate-ehcache</artifactId>
+      <version>4.3.5.Final</version>
+    </dependency>
 
-<dependency>
+   <dependency>
     <groupId>net.sf.ehcache</groupId>
     <artifactId>ehcache-core</artifactId>
     <version>2.6.9</version>
-</dependency>   
+   </dependency>   
 
 ##Steps to integrate EhCache to Hibernate Project
 * Enable ehCache into hibernate.cfg.xml
