@@ -1,13 +1,20 @@
-##Cache
-There may b HW support for it but essentially it is some algorithm which minimizes database access time
+###Cache in Database
+* Db access is costly operation.
+* Intention is to minimize database access without compromising on functionality.
+* Caching provide fast access to some piece of data.
+* Hibernate Caching is trying to minimize access of database without compromizing on functionality.
 
-##First Level Cache
+##Two types of Hibernate Caching are there
+* Primary
+* Secondary
+
+###Primary Level Cache
 * Enabled by default
-* Works in session scope. 
+* Works in session scope. This means, if we are trying to access same entity in same session - hibernate returns the same reference rather than querying database.
 * If you are trying to load same entity in same session, due to first level caching the second query will not access database.
-* Across different session, we won't see Primary session in action.
+* Across different session, we won't see Primary caching in action.
 
-##Second Level Cache 
+###Second Level Cache 
 * Primary Caching is not available across different session.
 * But, same entity is usually accessed across session. To minimize db access, secondary caching functionality kicks in.
 
