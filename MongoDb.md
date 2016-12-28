@@ -48,20 +48,6 @@
 * Every post have comments given by users with data,time, etc.
 
 * Tables in RDBMS - Comments, Blog, Tags
--------------  
-|           |
-| Comments  |
--------------
-
--------------
-|           |
-| Blogs     |
--------------
-
--------------
-|           |
-| Comments  |
--------------
 
 In MongoDB
 
