@@ -15,6 +15,11 @@
 * Hibernate OGM parses the JP-QL string & calls appropriate translator function to build native queries. 
 * For complex query, the Teiid query engine is used as an intermediate engine
 
-###How data is persisted
-
+###What Hibernate OGM supports
+* store data in key/value 
+* store data in document
+* Graph database - Neo4j
+* Support for collections
+* Support forJP-QL queries
+* Support for Hibernate text-search
   
